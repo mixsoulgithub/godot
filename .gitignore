@@ -1,0 +1,14 @@
+# Godot
+.godot/
+*.uid
+*.import
+*.translation
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+*.exe
+export/
+run.log
